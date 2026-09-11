@@ -155,7 +155,7 @@ j = 1, 2.
 \subsection{Сравнение методов Ньютона и перебора}
 При решении задачи встречи существенную роль играет способ поиска глобально оптимального решения в пространстве углов приложения импульсов, поскольку именно он определяет вычислительные затраты алгоритма. Простейший метод, позволяющий получить решение поставленной задачи без дополнительных предположений --- это метод перебора. В настоящей работе рассматривается метод Ньютона. Проведём сравнение их быстродействия при решении линейной двухимпульсной задачи встречи (\ref{problem_2_imp_linear_non_cond}). 
 
-Как показывают работы \cite{s15, s16}, структура функции характеристической скорости в эллиптическом случае оказывается существенно более сложной, чем в круговом. Поэтому будем проводить сравнение на восьми репрезентативных выборках задач встречи, соответствующих различным эксцентриситетам. Большие полуоси подобраны так, чтобы высоты перицентров орбит лежали в диапазоне $\approx 300 - 320$ км. Каждая выборка состоит из $300$ различных задач. Во всех случаях продолжительность встречи составляет одни сутки, а суммарная характеристическая скорость решения не превышает $50$ м/с.
+Как показывают работы \cite{s14, s15}, структура функции характеристической скорости в эллиптическом случае оказывается существенно более сложной, чем в круговом. Поэтому будем проводить сравнение на восьми репрезентативных выборках задач встречи, соответствующих различным эксцентриситетам. Большие полуоси подобраны так, чтобы высоты перицентров орбит лежали в диапазоне $\approx 300 - 320$ км. Каждая выборка состоит из $300$ различных задач. Во всех случаях продолжительность встречи составляет одни сутки, а суммарная характеристическая скорость решения не превышает $50$ м/с.
 
 Сформулируем требования к численному эксперименту. В качестве номинального примем решение $\mathcal{J}^*$, найденное методом перебора с шагом $2^\circ$ ($180$ точек на виток). Задачу будем считать решённой, если для найденного значения функции характеристической скорости $\mathcal{J}$ выполняется условие $\varepsilon = |\mathcal{J} - \mathcal{J}^*| / \mathcal{J}^* < 0.01$. Для каждого метода на каждой выборке подберём максимально грубый шаг сетки начальных приближений, обеспечивающий решение не менее $99\%$ задач. После этого измерим и усредним время решения по всей выборке. Такой подход позволит подобрать самые эффективные настройки для каждого метода.
 
@@ -293,7 +293,7 @@ j = 1, 2.
 
 \section{Численный пример}
 
-Практический интерес к задачам встречи на высокоэллиптических орбитах связан, в частности, с развитием автономных миссий группового полёта. Так, аппараты миссии PROBA-3 выполняют групповой полёт на высокоэллиптической орбите, причём программа полёта включает свободное движение, построение формации и её перестроение \cite{s17}. Поэтому для проверки алгоритма рассмотрим модельную задачу встречи на орбите с параметрами, близкими к орбите этой миссии. Пример не воспроизводит штатную программу PROBA-3, а используется для демонстрации работы метода при большом эксцентриситете.
+Практический интерес к задачам встречи на высокоэллиптических орбитах связан, в частности, с развитием автономных миссий группового полёта. Так, аппараты миссии PROBA-3 выполняют групповой полёт на высокоэллиптической орбите, причём программа полёта включает свободное движение, построение формации и её перестроение \cite{s16}. Поэтому для проверки алгоритма рассмотрим модельную задачу встречи на орбите с параметрами, близкими к орбите этой миссии. Пример не воспроизводит штатную программу PROBA-3, а используется для демонстрации работы метода при большом эксцентриситете.
 
 Начальная эпоха соответствует 1 января 2025 г., 00:00:00 TT. Во всех расчётах учитываются разложение гравитационного потенциала Земли EGM2008 до степени и порядка $16 \times 16$, сопротивление атмосферы в модели NRLMSISE-00, притяжение Солнца и Луны и давление солнечного излучения с конической моделью тени. Параметры активного КА и ограничения на управление приведены в табл. 1.
 
@@ -726,13 +726,11 @@ B_{\text{ft, 2}}^{(2)} =
 
 \bibitem{s13} \textit{Батраков Ю.В., Никольская Т.К.} Формулы для улучшения орбит близких спутников Земли, свободные от особенностей при нулевых наклонах и эксцентриситетах // Бюлл. Ин-та теорет. астрон. АН СССР. 1982. Т.~15, №~2. С.~71--75.
 
-\bibitem{s14} \textit{Bochkanov S.} ALGLIB numerical analysis library [Электронный ресурс]. URL: https://www.alglib.net/ (дата обращения: 07.04.2026).
+\bibitem{s14} \textit{Zhang G., Zhou D., Sun Z., Cao X.} Optimal two-impulse cotangent rendezvous between coplanar elliptical orbits // Journal of Guidance, Control, and Dynamics. 2013. V.~36, N~3. P.~677--685.
 
-\bibitem{s15} \textit{Zhang G., Zhou D., Sun Z., Cao X.} Optimal two-impulse cotangent rendezvous between coplanar elliptical orbits // Journal of Guidance, Control, and Dynamics. 2013. V.~36, N~3. P.~677--685.
+\bibitem{s15} \textit{Wang J., Baoyin H., Li J., Sun F.} Optimal four-impulse rendezvous between coplanar elliptical orbits // Science China Physics, Mechanics and Astronomy. 2011. V.~54, N~4. P.~792--802.
 
-\bibitem{s16} \textit{Wang J., Baoyin H., Li J., Sun F.} Optimal four-impulse rendezvous between coplanar elliptical orbits // Science China Physics, Mechanics and Astronomy. 2011. V.~54, N~4. P.~792--802.
-
-\bibitem{s17} \textit{Peters T.V., Branco J., Escorial D., Tarabini Castellani L., Cropp A.} Mission analysis for PROBA-3 nominal operations // Acta Astronautica. 2014. V.~102. P.~296--310.
+\bibitem{s16} \textit{Peters T.V., Branco J., Escorial D., Tarabini Castellani L., Cropp A.} Mission analysis for PROBA-3 nominal operations // Acta Astronautica. 2014. V.~102. P.~296--310.
 
 \end{thebibliography}
 
@@ -769,13 +767,11 @@ B_{\text{ft, 2}}^{(2)} =
 
 \bibitem{s13} \textit{Batrakov Yu.V., Nikolskaya T.K.} Formulas for improving the orbits of close Earth satellites free from singularities at zero inclinations and eccentricities. Bull. Inst. Theor. Astron. USSR Acad. Sci. 1982. V.~15, N~2. P.~71--75.
 
-\bibitem{s14} \textit{Bochkanov S.} ALGLIB numerical analysis library [Electronic resource]. URL: https://www.alglib.net/ (accessed: 07.04.2026).
+\bibitem{s14} \textit{Zhang G., Zhou D., Sun Z., Cao X.} Optimal two-impulse cotangent rendezvous between coplanar elliptical orbits. Journal of Guidance, Control, and Dynamics. 2013. V.~36, N~3. P.~677--685.
 
-\bibitem{s15} \textit{Zhang G., Zhou D., Sun Z., Cao X.} Optimal two-impulse cotangent rendezvous between coplanar elliptical orbits. Journal of Guidance, Control, and Dynamics. 2013. V.~36, N~3. P.~677--685.
+\bibitem{s15} \textit{Wang J., Baoyin H., Li J., Sun F.} Optimal four-impulse rendezvous between coplanar elliptical orbits. Science China Physics, Mechanics and Astronomy. 2011. V.~54, N~4. P.~792--802.
 
-\bibitem{s16} \textit{Wang J., Baoyin H., Li J., Sun F.} Optimal four-impulse rendezvous between coplanar elliptical orbits. Science China Physics, Mechanics and Astronomy. 2011. V.~54, N~4. P.~792--802.
-
-\bibitem{s17} \textit{Peters T.V., Branco J., Escorial D., Tarabini Castellani L., Cropp A.} Mission analysis for PROBA-3 nominal operations. Acta Astronautica. 2014. V.~102. P.~296--310.
+\bibitem{s16} \textit{Peters T.V., Branco J., Escorial D., Tarabini Castellani L., Cropp A.} Mission analysis for PROBA-3 nominal operations. Acta Astronautica. 2014. V.~102. P.~296--310.
 
 \end{thebibliography}
 \selectlanguage{russian}
