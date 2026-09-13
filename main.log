@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2025.12.11)  13 SEP 2026 16:43
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2025.12.11)  13 SEP 2026 20:37
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -757,47 +757,40 @@ Underfull \hbox (badness 1005) in paragraph at lines 138--140
 <./chiniaev/chiniaev1.png, id=43, 1106.534pt x 449.68pt>
 File: ./chiniaev/chiniaev1.png Graphic file (type png)
 <use ./chiniaev/chiniaev1.png>
-Package pdftex.def Info: ./chiniaev/chiniaev1.png  used on input line 163.
+Package pdftex.def Info: ./chiniaev/chiniaev1.png  used on input line 161.
 (pdftex.def)             Requested size: 452.9679pt x 184.07494pt.
  [5 <./chiniaev/chiniaev1.png>] [6] [7]
-Underfull \hbox (badness 10000) in paragraph at lines 256--258
+Underfull \hbox (badness 10000) in paragraph at lines 254--256
 \T2A/cmr/m/up/10.95 Решение (8[]) не учи-ты-ва-ет огра-ни-че-ние на ве-ли-чи-ну им-пуль-сов ско-ро-сти
  []
 
-[8]
-
-LaTeX Warning: `!h' float specifier changed to `!ht'.
-
-[9]
+[8] [9]
 <chiniaev/chiniaev2.png, id=63, 1385.175pt x 1264.725pt>
 File: chiniaev/chiniaev2.png Graphic file (type png)
 <use chiniaev/chiniaev2.png>
-Package pdftex.def Info: chiniaev/chiniaev2.png  used on input line 393.
+Package pdftex.def Info: chiniaev/chiniaev2.png  used on input line 391.
 (pdftex.def)             Requested size: 219.51892pt x 200.4431pt.
 <chiniaev/chiniaev3.png, id=64, 332.442pt x 303.534pt>
 File: chiniaev/chiniaev3.png Graphic file (type png)
 <use chiniaev/chiniaev3.png>
-Package pdftex.def Info: chiniaev/chiniaev3.png  used on input line 400.
+Package pdftex.def Info: chiniaev/chiniaev3.png  used on input line 398.
 (pdftex.def)             Requested size: 219.53413pt x 200.4431pt.
 
 
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
-[10]
-Underfull \vbox (badness 1019) has occurred while \output is active []
-
- [11 <./chiniaev/chiniaev2.png (PNG copy)> <./chiniaev/chiniaev3.png>] [12]
-Underfull \hbox (badness 3907) in paragraph at lines 555--558
+[10] [11 <./chiniaev/chiniaev2.png (PNG copy)> <./chiniaev/chiniaev3.png>] [12]
+Underfull \hbox (badness 3907) in paragraph at lines 553--556
 []\T2A/cmr/m/up/10.95 В на-сто-я-щем при-ло-же-нии при-ве-де-ны ана-ли-ти-че-ские вы-ра-же-ния для мат-ри-цы
  []
 
 [13] [14]
-Underfull \hbox (badness 1014) in paragraph at lines 727--728
+Underfull \hbox (badness 1014) in paragraph at lines 725--726
 []\T2A/cmr/m/it/10.95 Danielson D.A., Sagovac C.P., Neta B., Early L.W. \T2A/cmr/m/up/10.95 Semianalytic Satellite Theory
  []
 
 [15]
-Underfull \hbox (badness 1014) in paragraph at lines 768--769
+Underfull \hbox (badness 1014) in paragraph at lines 766--767
 []\T2A/cmr/m/it/10.95 Danielson D.A., Sagovac C.P., Neta B., Early L.W. \T2A/cmr/m/up/10.95 Semianalytic Satellite Theory
  []
 
@@ -831,13 +824,13 @@ LaTeX Warning: There were multiply-defined labels.
 Here is how much of TeX's memory you used:
  8638 strings out of 474222
  139417 string characters out of 5748732
- 1960975 words of memory out of 5000000
+ 1961975 words of memory out of 5000000
  30634 multiletter control sequences out of 15000+600000
  583229 words of font info for 100 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  59i,13n,65p,1765b,483s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/euler/euex10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfbx1000.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfbx1095.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfbx1200.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfbx1440.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm0800.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm0900.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm1000.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm1095.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfsl1095.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfti1000.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfti1095.pfb>
-Output written on main.pdf (18 pages, 934883 bytes).
+Output written on main.pdf (18 pages, 935207 bytes).
 PDF statistics:
  181 PDF objects out of 1000 (max. 8388607)
  121 compressed objects within 2 object streams
